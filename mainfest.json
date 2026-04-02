@@ -1,0 +1,15 @@
+{
+  "name": "撲克翻前策略矩陣",
+  "short_name": "撲克策略",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#0f172a",
+  "theme_color": "#1e293b",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/1055/1055823.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
